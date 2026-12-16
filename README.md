@@ -60,3 +60,12 @@ High-confidence errors are errors at 90% confidence or higher on digits.
 - Medium: https://medium.com/@adjimonkouatonou/your-ai-says-95-confident-should-you-believe-it-f8f28c8898a5
 - ORCID: https://orcid.org/0009-0005-5500-4919
 - Research hub: https://kadjimonn-cell.github.io/
+
+- Academia.edu: https://www.academia.edu/183970526/The_Confident_Wrong_Answer_Why_Accuracy_Alone_Cannot_Tell_You_Whether_to_Trust_an_AI_Model
+- Google Scholar: https://scholar.google.com/citations?user=yf0qPNsAAAAJ&hl=en
+- LinkedIn announcement: https://www.linkedin.com/posts/adjimonkouatonou_ai-model-calibration-ugcPost-7537270557936046080-fqIS/
+- LinkedIn carousel: https://www.linkedin.com/feed/update/urn:li:activity:7537191861166288899/
+
+## License
+
+Creative Commons Attribution 4.0 International (CC BY 4.0). See `LICENSE`.
