@@ -2,9 +2,9 @@
 
 **Model calibration | Expected Calibration Error (ECE) | AI trust | AI security | Random Forest | Logistic Regression | Support Vector Machine (SVM) | machine learning | probability calibration | confidently wrong**
 
-**DOI:** [10.5281/zenodo.25096766](https://doi.org/10.5281/zenodo.25096766)
+**DOI:** [10.5281/zenodo.25427977](https://doi.org/10.5281/zenodo.25427977)
 
-**Zenodo record:** https://zenodo.org/records/25096766
+**Zenodo record:** https://zenodo.org/records/25427977
 
 **Colab notebook:** https://colab.research.google.com/drive/1566HcAugFq8qHYnrJ3FdBVFM5TCIp7jZ?usp=sharing
 
@@ -25,7 +25,7 @@ calibration, model calibration, Expected Calibration Error, ECE, model trust, AI
 
 ## Citation
 
-Kouatonou, Adjimon (2026). *The Confident Wrong Answer: Why Accuracy Alone Cannot Tell You Whether to Trust an AI Model*. Zenodo. DOI: 10.5281/zenodo.25096766
+Kouatonou, Adjimon (2026). *The Confident Wrong Answer: Why Accuracy Alone Cannot Tell You Whether to Trust an AI Model*. Zenodo. DOI: 10.5281/zenodo.25427977
 
 ## Author
 
@@ -51,8 +51,8 @@ High-confidence errors are errors at 90% confidence or higher on digits.
 
 ## Links
 
-- DOI: https://doi.org/10.5281/zenodo.25096766
-- Zenodo: https://zenodo.org/records/25096766
+- DOI: https://doi.org/10.5281/zenodo.25427977
+- Zenodo: https://zenodo.org/records/25427977
 - Colab: https://colab.research.google.com/drive/1566HcAugFq8qHYnrJ3FdBVFM5TCIp7jZ?usp=sharing
 - ResearchGate: https://www.researchgate.net/publication/419223754
 - LinkedIn Article: https://www.linkedin.com/pulse/your-ai-says-95-confident-should-you-believe-adjimon-kouatonou--ut0lc/
